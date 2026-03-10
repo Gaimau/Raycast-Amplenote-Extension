@@ -1,0 +1,20 @@
+{
+  "name": "raycast-amplenote-extension",
+  "description": "A Raycast extension for adding tasks to AmpleNote.",
+  "version": "1.0.0",
+  "author": "Your Name",
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "Add Task",
+      "description": "Add a new task to AmpleNote",
+      "handler": "src/commands/addTask.ts"
+    }
+  ],
+  "dependencies": {
+    "axios": "^0.21.1"
+  },
+  "devDependencies": {
+    "typescript": "^4.4.3"
+  }
+}
